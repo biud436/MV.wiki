@@ -14,6 +14,8 @@
 [1]: https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/biud436/MV/blob/master/RS_MessageSystem.js "마지막으로 작업한 파일입니다"
 
 ## 버전 별 다운로드
+<p>2020.01.24 (v0.1.63) - <a href="https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/biud436/MV/blob/e7489fdea35b26f6b610a93acfd35cabef5d17e6/RS_MessageSystem.js" target="_blank" rel="noopener">다운로드</a></p>
+<p>2019.09.23 (v0.1.61) - <a href="https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/biud436/MV/blob/9b713e8157fffada26566f84406fa2afbb05e4e5/RS_MessageSystem.js" target="_blank" rel="noopener">다운로드</a></p>
 <p>2019.08.29 (v0.1.60) - <a href="https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/biud436/MV/blob/915813543c7d61cc4a84db61ad251ba9c087f478/RS_MessageSystem.js" target="_blank" rel="noopener">다운로드</a></p>
 <p>2019.08.07 (v0.1.59) - <a href="https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/biud436/MV/blob/f103ad57631e08bf4867495ed7cdc35a43688065/RS_MessageSystem.js" target="_blank" rel="noopener">다운로드</a></p>
 <p>2019.08.03 (v0.1.58) - <a href="https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/biud436/MV/blob/6a29bd105b0974bc4d57d5bcc20aef135db94934/RS_MessageSystem.js" target="_blank" rel="noopener">다운로드</a></p>
@@ -30,6 +32,10 @@
 ## 버전 로그
 
 ```text
+2020.01.24 (v0.1.63) : 
+- 말풍선 모드에서 타겟 캐릭터가 움직이지 않을 때, 배경 화면이 깜빡거리는 문제를 수정하였습니다.
+2019.09.23 (v0.1.61) :
+- 텍스트 정렬 명령어를 사용하지 않았을 때에도, 왼쪽으로 강제 정렬되는 문제를 수정하였습니다.
 2019.08.29 (v0.1.60) : 
 - 텍스트 정렬이 왼쪽일 때, 두 번째 라인에 공백이 삽입되는 문제를 수정하였습니다.
 2019.08.07 (v0.1.59) :
@@ -261,11 +267,11 @@
  
 실제로 이렇게 입력해야 합니다.
 
-![1](http://biud436.github.io/MV/images/hms_1.png "예제")
+![1](./images/hms_1.png "예제")
 
 이렇게 하면 다음과 같이 나오게 됩니다.
 
-![2](http://biud436.github.io/MV/images/hms_2.png "예제")
+![2](./images/hms_2.png "예제")
 
 예)
 ```css
@@ -278,7 +284,7 @@
 
 게임을 플레이하는 유저분들의 컴퓨터에 나눔고딕이 설치되어있지 않은 경우, 폰트가 두 번째 폰트로 설정됩니다. 이를 막으려면 다음 스크린샷처럼 커스텀 폰트를 로드해야 합니다.
 
-![font](http://biud436.github.io/MV/images/hms_font.png "폰트 설정하는 법")
+![font](./images/hms_font.png "폰트 설정하는 법")
 
 폰트는 기본적으로 ```./fonts``` 폴더에 있는 기본 폰트만 로드되지만 원한다면 추가 폰트 파일을 로드할 수 있습니다. 
 
@@ -368,7 +374,7 @@
 
 웹 색상의 경우, ```#RRGGBBAA``` 포맷을 사용하며, 각각 빨강, 녹색, 파랑, 알파(Alpha)를 뜻합니다. 16진수 값이며 FF는 완전 불투명을 의미하고 88은 반투명이며 00은 완전히 투명한 색상입니다. 알파값을 생략하면 기본 FF로 설정됩니다. 웹 색상 값은 포토샵이나 색상 표를 검색하면 쉽게 알아낼 수 있습니다.
 
-![hms_highlight_text_color](http://biud436.github.io/MV/images/hms_highlight_text_color.png "텍스트 배경색")
+![hms_highlight_text_color](./images/hms_highlight_text_color.png "텍스트 배경색")
 
 ## 텍스트에 그레디언트 적용
 
@@ -394,11 +400,11 @@
 ## 선택지 스타일의 변경
 선택지 스타일을 RPG Maker XP 스타일로 설정할 수가 있습니다. 
 
-![](http://biud436.github.io/MV/images/hms_xp.png)
+![](./images/hms_xp.png)
 
 XP 스타일로 설정할 경우, 다음과 같이 선택지 창이 안으로 나오게 됩니다.
 
-![](http://biud436.github.io/MV/images/hms_xpstyle.png)
+![](./images/hms_xpstyle.png)
 
 선택지 확장이나 라인 수가 4보다 클 경우 호환되지 않으니 주의하세요.
 
@@ -419,9 +425,9 @@ XP 스타일로 설정할 경우, 다음과 같이 선택지 창이 안으로 �
 <left> 태그는 메시지 시작 전에 정렬자 텍스트 코드로 정확히 자동 변환됩니다.</left> 
 ```
 
-![example image](http://biud436.github.io/MV/images/hms_align.png)
-![example image2](http://biud436.github.io/MV/images/hms_4.png)
-![example image2](http://biud436.github.io/MV/images/hms_5.png)
+![example image](./images/hms_align.png)
+![example image2](./images/hms_4.png)
+![example image2](./images/hms_5.png)
 
 ## 큰 페이스칩의 설정
 큰 페이스칩을 설정하려면 소재를 img/faces 폴더에 넣어주시기 바랍니다. 큰 페이스칩은 ```Big_``` 이라는 머릿말이 붙어있어야 합니다.
@@ -448,7 +454,7 @@ XP 스타일로 설정할 경우, 다음과 같이 선택지 창이 안으로 �
 ## 라인 갯수 변경
 대화창의 기본 라인 수를 변경하고 싶을 경우 아래와 같이 메시지 라인이라는 플러그인 커맨드를 사용하여 라인 수를 변경할 수 있습니다.
 
-![](http://biud436.github.io/MV/images/hms_multi_line.png)
+![](./images/hms_multi_line.png)
 
 ## 통화 서식 지정
 숫자에 통화 서식을 지정하여 세 자릿수 마다 콤마를 자동으로 찍어 출력합니다.
@@ -460,7 +466,7 @@ XP 스타일로 설정할 경우, 다음과 같이 선택지 창이 안으로 �
 ## 텍스트 코드 변경 기능
 텍스트 코드를 원하는 텍스트 코드로 변경할 수 있습니다. 끝에 느낌표가 붙어있는 경우, 느낌표는 변경하지 말고 그대로 둬야 합니다. 
 
-![](http://biud436.github.io/MV/images/hms_how_to_change_text_code.png)
+![](./images/hms_how_to_change_text_code.png)
 
 ## 노트 태그 기능
 문장의 표시가 시작되기 전에 메시지 설정을 노트 태그로 바꾸는 기능입니다.
@@ -493,7 +499,7 @@ RPG Maker MV는 이전 시리즈와 달리 동기 방식이 아니라 비동기 
 
 영어, 일본어, 중국어 텍스트 코드까지 지원하는 플러그인이지만, 실제로 이 언어들을 사용하는 국가에서 이 플러그인을 쓰고 있진 않습니다. 그래서 그냥 한국어로만 작성하였습니다. (영어, 일본어, 중국어 텍스트 코드를 사용하고 있다는 분이 한 분이라도 있다면 필자에게 연락을 하십시오.)
 
-![3](http://biud436.github.io/MV/images/hms_3.png)
+![3](./images/hms_3.png)
 
 0을 입력하면 기본 값이 나오는 게 아니라 0이 입력되니 주의하시기 바랍니다. 이는 값을 잘못 입력했을 때 기본 값이 나오게 하는 기능이었지만 정작 0을 입력할 수가 없어서 이 기능을 제외했으며 모든 값을 입력할 수 있게 해놨습니다. 다만 잘못 입력하면 오류가 생길 수도 있다는 점을 잊지 마십시오.
 
